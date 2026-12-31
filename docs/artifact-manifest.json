@@ -1,0 +1,22 @@
+[
+  {
+    "path": "artifacts/Olympic Dashboard.pbix",
+    "bytes": 6685328,
+    "sha256": "426a79c32b689601aace09a4bcb90274365fff07568d09f70664f9ef6b32d969"
+  },
+  {
+    "path": "artifacts/Olympic Dashboard.pdf",
+    "bytes": 725664,
+    "sha256": "43f4c6e284bbbe009774a3f877149ae5354498750311f9233390a76c72fd2f69"
+  },
+  {
+    "path": "images/page-01.png",
+    "bytes": 202768,
+    "sha256": "d0682da5609251b5f5d6c696f3c888b8d5edee57ba75459ada343e371f37f628"
+  },
+  {
+    "path": "images/page-02.png",
+    "bytes": 165417,
+    "sha256": "8bb72d2ee0f1e4ab754dec7dd51bf034bfb85881939fa09a99809ad079dc77ff"
+  }
+]
